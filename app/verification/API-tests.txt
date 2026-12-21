@@ -1,0 +1,33 @@
+test_01_unauthorized (test_app.InsuranceTests.test_01_unauthorized) ... ok
+test_02_bad_password (test_app.InsuranceTests.test_02_bad_password) ... ok
+test_03_viewer_cannot_write (test_app.InsuranceTests.test_03_viewer_cannot_write) ... ok
+test_04_duplicate_phone (test_app.InsuranceTests.test_04_duplicate_phone) ... ok
+test_05_stale_client_version (test_app.InsuranceTests.test_05_stale_client_version) ... ok
+test_06_premium_rounding (test_app.InsuranceTests.test_06_premium_rounding) ... ok
+test_07_wrong_dates (test_app.InsuranceTests.test_07_wrong_dates) ... ok
+test_08_duplicate_policy (test_app.InsuranceTests.test_08_duplicate_policy) ... ok
+test_09_activation_requires_full_payment (test_app.InsuranceTests.test_09_activation_requires_full_payment) ... ok
+test_10_overpayment_rollback (test_app.InsuranceTests.test_10_overpayment_rollback) ... ok
+test_11_repeated_receipt (test_app.InsuranceTests.test_11_repeated_receipt) ... ok
+test_12_concurrent_payments (test_app.InsuranceTests.test_12_concurrent_payments) ... ok
+test_13_cancel_rules (test_app.InsuranceTests.test_13_cancel_rules) ... ok
+test_14_claim_requires_active_policy (test_app.InsuranceTests.test_14_claim_requires_active_policy) ... ok
+test_15_claim_date_boundaries (test_app.InsuranceTests.test_15_claim_date_boundaries) ... ok
+test_16_claim_exceeds_insured_sum (test_app.InsuranceTests.test_16_claim_exceeds_insured_sum) ... ok
+test_17_agent_cannot_approve (test_app.InsuranceTests.test_17_agent_cannot_approve) ... ok
+test_18_claim_lifecycle (test_app.InsuranceTests.test_18_claim_lifecycle) ... ok
+test_19_aggregate_claim_limit (test_app.InsuranceTests.test_19_aggregate_claim_limit) ... ok
+test_20_reject_requires_reason (test_app.InsuranceTests.test_20_reject_requires_reason) ... ok
+test_21_foreign_key (test_app.InsuranceTests.test_21_foreign_key) ... ok
+test_22_report_reconciles (test_app.InsuranceTests.test_22_report_reconciles) ... ok
+test_23_sql_injection_is_data (test_app.InsuranceTests.test_23_sql_injection_is_data) ... ok
+test_24_invalid_money_types (test_app.InsuranceTests.test_24_invalid_money_types) ... ok
+test_25_logout_revokes_token (test_app.InsuranceTests.test_25_logout_revokes_token) ... ok
+test_26_audit_and_access (test_app.InsuranceTests.test_26_audit_and_access) ... ok
+test_27_empty_and_invalid_json (test_app.InsuranceTests.test_27_empty_and_invalid_json) ... ok
+test_28_persistence_on_reconnect (test_app.InsuranceTests.test_28_persistence_on_reconnect) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 5.161s
+
+OK

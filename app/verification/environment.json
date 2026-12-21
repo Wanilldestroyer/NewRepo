@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-20",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "sqlite": "3.53.1",
+  "api_tests": 28,
+  "browser": "Google Chrome headless via DevTools Protocol",
+  "database": "isolated temporary database",
+  "scope": "local functional checks; no load or penetration testing"
+}

@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "flow": [
+    "login",
+    "create client",
+    "create policy",
+    "reject overpayment",
+    "payment",
+    "activate",
+    "register claim",
+    "approve",
+    "record payout",
+    "logout"
+  ],
+  "javascriptExceptions": 0
+}

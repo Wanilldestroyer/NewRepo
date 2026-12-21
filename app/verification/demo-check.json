@@ -1,0 +1,9 @@
+{
+  "policies": 3,
+  "premium_cents": 2150000,
+  "active": 2,
+  "paid_cents": 1950000,
+  "debt_cents": 200000,
+  "claim_paid_cents": 0,
+  "open_claims": 1
+}

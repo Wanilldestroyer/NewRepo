@@ -1,0 +1,14 @@
+{
+  "README.txt": "8419e2e52f2b06a7738972c55ee6ce935dbd0f0ff413d464e8c8a1c69f6730d2",
+  "schema.sql": "38382fabc9dc7c413f9a5a2db95750a54ee9583080fb0881cc5c263810e75d22",
+  "server.py": "1355a45592ee18c7d1d2177d9e84aae215ff3e1956f6f3568df653abfe9fb0d4",
+  "start.bat": "e3ea9b7c55f17181e39c231e282c938f85a434522d54c883e5bdacb5201693d8",
+  "test_app.py": "eca2b7c3a63e1733d6d591cb5203da56c7bb9c1f82743cf0a80ba0eff44f4b82",
+  "static/app.js": "86a4e5d931f161ee5f7e01168d189a60f7a08b625d146695877235310cd62c8c",
+  "static/index.html": "2f51f8a3ce9117e1365c8f180a2d49c03c042b33deedbcb8097e801b315a0b1b",
+  "static/style.css": "6c26575d8b26857b36d87839bee61c15803b2b020f4c072ef931f23cdcc104ee",
+  "verification/API-tests.txt": "c6545c6860a25738952e5e0ee00aa1096573d4935b09f81c342292a1d5c5ddfe",
+  "verification/browser-results.json": "df9c2ca523eb2be3a84aaafe2d8497ebb54e71841aa081bacc6f10bfb77791d3",
+  "verification/demo-check.json": "1c66dae5aa74050380b98e4186ad85657f2d460bfb4458b7621e7378c671b33d",
+  "verification/environment.json": "5589068e93d45457ee4e92c4890ec842c412737e2ed99fe75c5a42424ebbf4b5"
+}
